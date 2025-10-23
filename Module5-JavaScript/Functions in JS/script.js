@@ -40,8 +40,8 @@
 // Function Definition.
 // function summation1(r, k) {
 //     const Result = r + k;
-//     // console.log("Result:",Result);
-//     //return Result
+//     console.log("Result:",Result);
+//     return Result
 // }
 // summation1(20 , 12) // Function Call.
 // console.log(summation1); // This is Wrong (Without using patenthesis after writing the variable)
@@ -52,10 +52,10 @@
 
 // let summation = function(r,k) {
 //     const Result = r + k;
-//     return Result
+//     return Result;
 // }
 
-// // Function call
+//  Function call
 // console.log(summation(12,23));
 
 // console.log(summation); // This is Wrong (Without using patenthesis after writing the variable)
